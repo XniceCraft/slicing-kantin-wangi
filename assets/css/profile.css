@@ -1,0 +1,180 @@
+/* RESET & FONT DASAR */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+/* CONTAINER UTAMA */
+.app-container {
+    width: 100%;
+    max-width: 400px;
+    background-color: #f9fafb;
+    min-height: 100vh;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+/* STATUS BAR (Jam & Baterai) */
+.status-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 20px;
+    background-color: #EAA11C; 
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    position: relative;
+    z-index: 20; 
+}
+
+.status-bar .icons {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* HEADER ORANYE */
+.profile-header {
+    background-color: #EAA11C;
+    padding: 10px 20px 50px 20px; 
+    color: #ffffff;
+    position: relative;
+}
+
+/* Tombol Back di Header */
+.btn-back {
+    background: none;
+    border: none;
+    color: #ffffff;
+    cursor: pointer;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    padding: 0;
+}
+
+/* Teks Judul di Header */
+.header-title {
+    text-align: center;
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 25px;
+    margin-top: -30px;
+}
+
+/* Area Foto & Nama */
+.profile-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Lingkaran Foto Profil */
+.avatar {
+    width: 60px;
+    height: 60px;
+    background-color: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+/* Teks Nama & Email */
+.user-details h2 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 2px;
+}
+
+.user-details p {
+    font-size: 12px;
+    color: #fef3c7;
+    margin-bottom: 2px;
+}
+
+/* AREA KONTEN */
+.content-area {
+    padding: 0 20px 20px 20px;
+    flex: 1;
+    margin-top: -30px; 
+    position: relative;
+    z-index: 10;
+    display: flex;
+    flex-direction: column;
+    gap: 15px; 
+}
+
+/* KOTAK MENU */
+.menu-group {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05); 
+    overflow: hidden;
+}
+
+.menu-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 20px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.menu-item:hover {
+    background-color: #f9fafb;
+}
+
+.menu-divider {
+    height: 1px;
+    background-color: #f3f4f6;
+    margin-left: 50px; 
+    margin-right: 20px;
+}
+
+.menu-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 14px;
+    color: #374151;
+    font-weight: 500;
+}
+
+.menu-icon {
+    width: 20px;
+    height: 20px;
+    color: #6b7280;
+}
+
+.menu-item.logout .menu-icon,
+.menu-item.logout .menu-left {
+    color: #ef4444;
+}
+
+.menu-arrow {
+    color: #9ca3af;
+    font-size: 18px;
+}
+
+/* BOTTOM NAVIGATION */
+.bottom-nav {
+    width: 100px;
+    height: 4px;
+    background-color: #1f2937;
+    border-radius: 2px;
+    margin: 20px auto;
+}

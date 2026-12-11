@@ -1,0 +1,276 @@
+/* ===== Pengaturan dasar ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", Arial, sans-serif;
+  background: #1e1e1e;
+  display: flex;
+  justify-content: center;
+  padding: 24px 0;
+  color: #0a0a0a;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+/* ===== Layar HP ===== */
+.layar {
+  width: 393px;
+  min-height: 852px;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ===== Status bar ===== */
+.status-bar {
+  height: 47px;
+  background: #f5f5f5;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 14px 2px 33px;
+}
+
+.jam {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.ikon-status {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  transform: scale(0.92);
+  transform-origin: right center;
+}
+
+/* ===== Header ===== */
+.header {
+  position: relative;
+  height: 84px;
+}
+
+.tombol-kembali {
+  position: absolute;
+  left: 15px;
+  top: 26px;
+  width: 19px;
+  height: 19px;
+  display: flex;
+}
+
+.header h1 {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 25.5px;
+  text-align: center;
+  font-size: 22.4px;
+  line-height: 28px;
+  font-weight: 700;
+  letter-spacing: -0.6px;
+  pointer-events: none;
+}
+
+/* ===== Kotak centang (checkbox) ===== */
+.cek {
+  appearance: none;
+  -webkit-appearance: none;
+  position: relative;
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  border: 1px solid #dcdcdc;
+  border-radius: 7px;
+  background: #ffffff;
+  cursor: pointer;
+}
+
+.cek:checked {
+  background: #06e88a;
+  border-color: #06e88a;
+}
+
+/* tanda centang */
+.cek:checked::after {
+  content: "";
+  position: absolute;
+  left: 7.5px;
+  top: 2px;
+  width: 7px;
+  height: 13px;
+  border: solid #07702f;
+  border-width: 0 2px 2px 0;
+  transform: rotate(42deg);
+}
+
+/* ===== Pilih semua ===== */
+.pilih-semua span {
+  position: relative;
+  top: 2px;
+}
+
+.pilih-semua {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  height: 24px;
+  padding-left: 16px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* ===== Daftar menu ===== */
+.daftar {
+  padding-top: 23px;
+}
+
+.item {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  height: 56px;
+  padding-left: 16px;
+}
+
+/* jarak antar menu mengikuti desain (tidak sama rata) */
+.item:nth-child(2) { margin-top: 41px; }
+.item:nth-child(3) { margin-top: 34px; }
+.item:nth-child(4) { margin-top: 36px; }
+.item:nth-child(5) { margin-top: 37px; }
+.item:nth-child(6) { margin-top: 38px; }
+
+.item .cek {
+  margin-right: 14px;
+}
+
+.item img {
+  width: 56px;
+  height: 56px;
+  border-radius: 8px;
+  object-fit: cover;
+  margin-right: 15px;
+}
+
+.nama-menu {
+  margin-top: -2px;
+  font-size: 11.4px;
+  line-height: 14px;
+  font-weight: 600;
+  color: #111111;
+}
+
+.kantin {
+  margin-top: 9.5px;
+  font-size: 9.5px;
+  line-height: 12px;
+  font-weight: 500;
+  color: #1a1a1a;
+}
+
+.harga {
+  margin-top: 10.5px;
+  font-size: 11.7px;
+  line-height: 14px;
+  font-weight: 600;
+  color: #f89b21;
+}
+
+/* hapus, kurang, jumlah, tambah */
+.aksi {
+  position: absolute;
+  left: 292px;
+  top: 41px;
+  display: flex;
+  align-items: flex-start;
+}
+
+.ikon-hapus {
+  margin-right: 13px;
+}
+
+.ikon-kurang {
+  margin-top: 6.5px;
+  margin-right: 8px;
+}
+
+.jumlah {
+  margin-top: 2.5px;
+  font-size: 13px;
+  line-height: 14px;
+  font-weight: 500;
+  color: #1a1a1a;
+  margin-right: 5px;
+}
+
+.ikon-tambah {
+  margin-top: 6.5px;
+}
+
+/* ===== Total pembayaran ===== */
+.total {
+  margin-top: auto;
+  height: 59px;
+  padding: 12px 16px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.label-total {
+  margin-top: -12px;
+  font-size: 12.3px;
+  line-height: 14px;
+  font-weight: 500;
+  color: #000000;
+}
+
+.nilai-total {
+  margin-top: 7px;
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: 600;
+  color: #f89b21;
+}
+
+.tombol-checkout {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  width: 98px;
+  height: 32px;
+  border-radius: 9px;
+  background: #ff8d28;
+  color: #ffffff;
+  font-size: 15.2px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* ===== Bagian paling bawah ===== */
+.bawah {
+  height: 36px;
+  background: #f5f5f5;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  padding-bottom: 8px;
+}
+
+.home-indicator {
+  width: 140px;
+  height: 5px;
+  border-radius: 5px;
+  background: #000000;
+}

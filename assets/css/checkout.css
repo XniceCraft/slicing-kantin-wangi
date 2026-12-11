@@ -1,0 +1,282 @@
+/* RESET & FONT DASAR */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+/* CONTAINER UTAMA */
+.app-container {
+    width: 100%;
+    max-width: 400px;
+    background-color: #ffffff;
+    min-height: 100vh;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 80px;
+}
+
+/* STATUS BAR */
+.status-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 20px;
+    background-color: #ffffff;
+    color: #000;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.status-bar .icons {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* HEADER */
+.page-header {
+    display: flex;
+    align-items: center;
+    padding: 15px 20px;
+    background-color: #ffffff;
+    border-bottom: 1px solid #f3f4f6;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.btn-back {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    margin-right: 15px;
+    color: #000;
+}
+
+.page-title {
+    font-size: 18px;
+    font-weight: 600;
+    color: #1f2937;
+}
+
+/* KONTEN UTAMA */
+.content-area {
+    padding: 20px;
+    flex: 1;
+    overflow-y: auto;
+}
+
+.section-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: #1f2937;
+    margin-bottom: 12px;
+}
+
+.mt-20 { margin-top: 25px; }
+
+/* RINGKASAN PESANAN */
+.order-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.item-img {
+    width: 60px;
+    height: 60px;
+    border-radius: 8px;
+    object-fit: cover;
+    margin-right: 15px;
+    background-color: #f3f4f6;
+}
+
+.item-details {
+    flex: 1;
+}
+
+.item-details h3 {
+    font-size: 14px;
+    font-weight: 600;
+    color: #1f2937;
+    margin-bottom: 2px;
+}
+
+.item-details p {
+    font-size: 11px;
+    color: #6b7280;
+    margin-bottom: 2px;
+}
+
+.item-price {
+    font-size: 13px;
+    font-weight: 600;
+    color: #1f2937;
+    display: block;
+    margin-top: 4px;
+}
+
+.item-qty {
+    font-size: 12px;
+    font-weight: 600;
+    color: #6b7280;
+    display: flex;
+    gap: 8px;
+}
+
+/* METODE PEMBAYARAN */
+.payment-methods {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.payment-option {
+    display: flex;
+    align-items: center;
+    padding: 14px 16px;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: border-color 0.2s;
+}
+
+.payment-option:hover {
+    border-color: #d1d5db;
+}
+
+/* Menyembunyikan radio button asli */
+.payment-option input[type="radio"] {
+    display: none;
+}
+
+/* Lingkaran Kustom untuk Radio Button */
+.radio-custom {
+    width: 20px;
+    height: 20px;
+    border: 2px solid #d1d5db;
+    border-radius: 50%;
+    margin-right: 12px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+/* Saat radio dipilih */
+.payment-option input[type="radio"]:checked + .radio-custom {
+    border-color: #EAA11C; 
+    background-color: #EAA11C;
+}
+
+/* Titik putih di tengah saat dipilih */
+.payment-option input[type="radio"]:checked + .radio-custom::after {
+    content: '';
+    width: 8px;
+    height: 8px;
+    background-color: #ffffff;
+    border-radius: 50%;
+}
+
+/* Ikon Pembayaran */
+.payment-icon {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 15px;
+    border-radius: 8px;
+}
+
+/* Warna ikon */
+.payment-icon.bank { color: #3b82f6; background-color: #eff6ff; }
+.payment-icon.ewallet { color: #f97316; background-color: #fff7ed; }
+.payment-icon.qris { color: #ef4444; background-color: #fef2f2; }
+.payment-icon.cash { color: #10b981; background-color: #ecfdf5; }
+
+.payment-icon svg {
+    width: 20px;
+    height: 20px;
+}
+
+.payment-text {
+    font-size: 14px;
+    font-weight: 600;
+    color: #1f2937;
+}
+
+/* RINCIAN PEMBAYARAN */
+.payment-summary {
+    margin-top: 25px;
+    background-color: #f9fafb;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    color: #4b5563;
+    margin-bottom: 10px;
+}
+
+.summary-divider {
+    height: 1px;
+    background-color: #e5e7eb;
+    margin: 10px 0;
+}
+
+.summary-row.total {
+    font-size: 15px;
+    font-weight: 600;
+    color: #1f2937;
+    margin-bottom: 0;
+}
+
+.total-price {
+    color: #EAA11C;
+    font-weight: 700;
+}
+
+/* TOMBOL CHECKOUT */
+.checkout-footer {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 15px 20px;
+    background-color: #ffffff;
+    border-top: 1px solid #f3f4f6;
+    box-shadow: 0 -4px 10px rgba(0,0,0,0.02);
+}
+
+.btn-checkout {
+    width: 100%;
+    padding: 16px;
+    background-color: #EAA11C;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn-checkout:hover {
+    background-color: #d88f15;
+}

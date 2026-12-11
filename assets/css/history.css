@@ -1,0 +1,228 @@
+/* ===== Pengaturan dasar ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", Arial, sans-serif;
+  background: #1e1e1e;
+  display: flex;
+  justify-content: center;
+  padding: 24px 0;
+  color: #0a0a0a;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+/* ===== Layar HP ===== */
+.layar {
+  width: 393px;
+  min-height: 852px;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ===== Status bar ===== */
+.status-bar {
+  height: 47px;
+  background: #f5f5f5;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 14px 2px 33px;
+}
+
+.jam {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.ikon-status {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  transform: scale(0.92);
+  transform-origin: right center;
+}
+
+/* ===== Header ===== */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 13px 16px 0;
+}
+
+.header h1 {
+  font-size: 22.7px;
+  font-weight: 700;
+  letter-spacing: -0.6px;
+}
+
+.tombol-bulat {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid #f1f0ee;
+  background: #fffdfa;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ===== Tombol kategori ===== */
+.kategori {
+  display: flex;
+  gap: 8px;
+  padding: 16px 16px 0;
+}
+
+.chip {
+  height: 24px;
+  border: 1px solid #fab357;
+  border-radius: 20px;
+  background: #fffaf3;
+  color: #eb9a22;
+  font-size: 9.6px;
+  font-weight: 500;
+}
+
+/* lebar tiap tombol, disamakan dengan desain */
+.chip:nth-child(1) { width: 55px; }
+.chip:nth-child(2) { width: 92px; }
+.chip:nth-child(3) { width: 88px; }
+.chip:nth-child(4) { width: 76px; }
+
+.chip.aktif {
+  background: #f89b21;
+  border-color: #f89b21;
+  color: #ffffff;
+}
+
+/* ===== Kartu pesanan ===== */
+.daftar-pesanan {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 15px 16px 0;
+}
+
+.card {
+  height: 201px;
+  border: 1px solid #e6e6e6;
+  border-radius: 10px;
+}
+
+.garis {
+  height: 2px;
+  background: #eeeeee;
+  width: calc(100% - 7px); /* garis tidak sampai ujung kanan */
+}
+
+/* Bagian atas kartu */
+.card-header {
+  height: 56.5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 16px 21px 0 16px;
+}
+
+.nama-kantin {
+  font-size: 9.65px;
+  line-height: 14px;
+  font-weight: 600;
+}
+
+.tanggal {
+  font-size: 8px;
+  line-height: 12px;
+  margin-top: 1px;
+  color: #8c8c8c;
+}
+
+.status {
+  width: 60px;
+  height: 25px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid #3eeda4;
+  border-radius: 20px;
+  background: #e6fef4;
+  color: #20e08f;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+/* Bagian tengah kartu */
+.card-menu {
+  height: 79px;
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 15px 16px 0;
+}
+
+.card-menu img {
+  width: 48px;
+  height: 48px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.nama-menu {
+  font-size: 13.4px;
+  line-height: 18px;
+  font-weight: 600;
+}
+
+.jumlah {
+  font-size: 7.5px;
+  line-height: 10px;
+  margin-top: 4px;
+  color: #8c8c8c;
+}
+
+/* Bagian bawah kartu */
+.card-total {
+  padding: 14px 16px 0;
+}
+
+.label-total {
+  font-size: 9.7px;
+  line-height: 14px;
+  font-weight: 600;
+}
+
+.harga {
+  font-size: 9.7px;
+  line-height: 14px;
+  margin-top: 2px;
+  color: #808080;
+}
+
+/* ===== Bagian paling bawah ===== */
+.bawah {
+  height: 32px;
+  margin-top: auto;
+  background: #f5f5f5;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  padding-bottom: 7px;
+}
+
+.home-indicator {
+  width: 140px;
+  height: 5px;
+  border-radius: 5px;
+  background: #000000;
+}
