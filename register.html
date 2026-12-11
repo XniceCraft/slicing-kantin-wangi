@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Daftar</title>
+    <link rel="stylesheet" href="assets/css/tailwind.css" />
+  </head>
+  <body class="grid h-dvh place-items-center overflow-hidden bg-neutral-300">
+    <div
+      class="relative flex h-dvh w-108 flex-col overflow-hidden rounded-[4rem] border-[0.75rem] border-black before:absolute before:left-1/2 before:top-2 before:z-10 before:h-10 before:w-32 before:-translate-x-1/2 before:rounded-full before:bg-black bg-background"
+    >
+      <div
+        class="flex h-12 shrink-0 items-center justify-between bg-neutral-100 px-8"
+      >
+        <time class="text-base font-semibold">9:41</time>
+        <div class="flex items-center gap-2">
+          <img src="assets/icons/cell-signal-full.svg" alt="" class="h-4" />
+          <img src="assets/icons/wifi-high.svg" alt="" class="h-4" />
+          <img src="assets/icons/battery-full.svg" alt="" class="h-4" />
+        </div>
+      </div>
+      <main class="flex-1 overflow-y-auto scrollbar-none">
+        <div class="relative mt-12 flex h-10 items-center justify-center px-12">
+          <a
+            href="start.html"
+            aria-label="Kembali"
+            class="absolute left-12 top-0 grid size-10 place-items-center"
+            ><img src="assets/icons/arrow-left.svg" alt="" class="size-4"
+          /></a>
+          <h1 class="text-2xl font-semibold">Buat Akun Baru</h1>
+        </div>
+        <form action="#" class="mt-8 flex flex-col gap-5 px-12 pb-8">
+          <label class="flex flex-col gap-2 font-medium"
+            >Nama
+            <input
+              type="text"
+              name="name"
+              placeholder="Masukkan Nama Kamu"
+              required
+              class="h-10 rounded-lg bg-neutral-100 px-3 font-normal placeholder:text-neutral-500 text-sm"
+            />
+          </label>
+          <label class="flex flex-col gap-2 font-medium"
+            >Email
+            <input
+              type="email"
+              name="email"
+              placeholder="Masukkan Email Kamu"
+              required
+              class="h-10 rounded-lg bg-neutral-100 px-3 font-normal placeholder:text-neutral-500 text-sm"
+            />
+          </label>
+          <label class="relative flex flex-col gap-2 font-medium"
+            >Kata Sandi
+            <input
+              type="password"
+              name="password"
+              placeholder="Masukkan Kata Sandi"
+              required
+              class="h-10 rounded-lg bg-neutral-100 px-3 font-normal placeholder:text-neutral-500 text-sm"
+            />
+            <img
+              src="assets/icons/eye.svg"
+              alt=""
+              class="absolute bottom-3 right-3 size-4"
+            />
+          </label>
+          <label class="relative flex flex-col gap-2 font-medium"
+            >Konfirmasi Kata Sandi
+            <input
+              type="password"
+              name="password_confirmation"
+              placeholder="Masukkan Ulang Kata Sandi"
+              required
+              class="h-10 rounded-lg bg-neutral-100 px-3 font-normal placeholder:text-neutral-500 text-sm"
+            />
+            <img
+              src="assets/icons/eye.svg"
+              alt=""
+              class="absolute bottom-3 right-3 size-4"
+            />
+          </label>
+          <fieldset class="flex gap-4 text-xs">
+            <legend class="mb-2 text-base font-medium">Jenis Kelamin</legend>
+            <label class="flex items-center gap-2"
+              ><input
+                type="radio"
+                name="gender"
+                value="male"
+                required
+                class="size-4 accent-primary"
+              />Laki-Laki</label
+            >
+            <label class="flex items-center gap-2"
+              ><input
+                type="radio"
+                name="gender"
+                value="female"
+                required
+                class="size-4 accent-primary"
+              />Perempuan</label
+            >
+          </fieldset>
+          <button
+            class="grid h-10 place-items-center rounded-2xl text-xs font-medium bg-primary text-white"
+          >
+            Daftar Sekarang
+          </button>
+          <p class="-my-1 text-center text-xs">atau</p>
+          <button
+            type="button"
+            class="flex h-10 items-center justify-center gap-2 rounded-2xl border border-primary bg-background text-xs font-medium text-primary"
+          >
+            <img
+              src="assets/icons/google-logo.svg"
+              alt=""
+              class="size-4"
+            />Masuk dengan Google
+          </button>
+        </form>
+      </main>
+      <div
+        class="flex h-8 shrink-0 items-end justify-center bg-neutral-100 pb-2"
+      >
+        <div class="h-1 w-34 rounded-full bg-black"></div>
+      </div>
+    </div>
+  </body>
+</html>

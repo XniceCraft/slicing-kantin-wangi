@@ -1,0 +1,26 @@
+@import url("https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap");
+@import "tailwindcss";
+@source "./*.html";
+
+@theme {
+  --font-sans: Geist, sans-serif;
+  --color-primary: #F89B21;
+  --color-secondary: #F3E521;
+  --color-accent: #E2A223;
+  --color-background: #FFFAF3;
+  --color-foreground: #1F1200;
+  --color-success: #06E88A;
+  --color-info: #30BDFF;
+  --color-warning: #EFEC40;
+  --color-danger: #FF5B4C;
+}
+
+@layer base {
+  html { font-size: calc(100dvh / 56.125); }
+  body { @apply font-sans text-foreground; }
+  button:not(:disabled) { cursor: pointer; }
+}
+
+@utility scrollbar-none {
+  scrollbar-width: none;
+}
